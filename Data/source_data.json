@@ -1,0 +1,3908 @@
+{
+  "generated_at": "2026-12-14T15:41:25Z",
+  "plan_years": [
+    2027
+  ],
+  "fields": [
+    "snapshot_date",
+    "plan_year",
+    "issuer_name",
+    "origination_type",
+    "origination_platform",
+    "enrollment_count",
+    "source_system",
+    "snapshot_id"
+  ],
+  "labels": {
+    "snapshot_date": "Snapshot Date",
+    "plan_year": "Plan Year",
+    "issuer_name": "Issuer Name",
+    "origination_type": "Origination Type",
+    "origination_platform": "Origination Platform",
+    "enrollment_count": "Enrollment Count",
+    "source_system": "Source System",
+    "snapshot_id": "Snapshot Id"
+  },
+  "rows": [
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 408,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 27,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 36,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 12,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 8,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Alliant Health Plans",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Allstate Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 124,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 335,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 5974,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 9,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 28,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 83,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 33,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 9,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 14,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 38,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 215,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 97,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 20,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Anthem BCBS",
+      "enrollment_count": 130,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 32,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 31,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 169,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 8,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 6,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 11,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Caresource",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 17,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 203,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 323,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 6,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 29,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 148,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Catch Insurance, LLC",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 301,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 15083,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 1376,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 37,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 22,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 147,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 194,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 135,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 17,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 63,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 90,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 1551,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 626,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 34,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Centene-Ambetter",
+      "enrollment_count": 221,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 21,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 26,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 82,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 11,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 30,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 9,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Cigna",
+      "enrollment_count": 11,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Enterate Insurance",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 141,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 901,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 631,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 11,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 47,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 209,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 343,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthMarkets",
+      "enrollment_count": 13,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 25405,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 110034,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 88964,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 1607,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 118,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 6116,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 25,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 1795,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 1556,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 91,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 316,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 537,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 50352,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 65051,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 308,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "HealthSherpa",
+      "enrollment_count": 2413,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 52,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 1876,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 750,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 8,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 770,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 13,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 108,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 393,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "JET Health Solutions",
+      "enrollment_count": 34,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 8,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 44,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 277,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 100,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 25,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 11,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 28,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 2984,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 32,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 18,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Kaiser Permanente",
+      "enrollment_count": 220,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 127,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 889,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 594,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 44,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 9,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 8,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 6,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 299,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 374,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 6,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Lucie, Inc.",
+      "enrollment_count": 23,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 469,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 5154,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 1787,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 8,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 4,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 152,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 21,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 14,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 372,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 1865,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "MyMFG",
+      "enrollment_count": 40,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 99,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 187,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 32,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 25,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 14,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 15,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 250,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 1216,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Oscar Health",
+      "enrollment_count": 86,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Quotit",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 158,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 230,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 580,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 29,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 21,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 12,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 7,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 6,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 286,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 117,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Stride Health",
+      "enrollment_count": 53,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 10,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 69,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 127,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 12,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 9,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 9,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 43,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 18,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 5,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "United HealthCare",
+      "enrollment_count": 23,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Alliant Health Plans, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 31,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Ambetter from Peach State Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 48,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Anthem Blue Cross and Blue Shield",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 109,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Antidote Health Plan",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "BEST Life and Health Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "CareSource Georgia Co.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 13,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Delta Dental Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 2,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "DentaQuest National Insurance Company, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 3,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Dominion Dental Services, Inc",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Humana Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 36,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "Oscar Health Plan of Georgia",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 28,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare Insurance Company",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": null,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    },
+    {
+      "snapshot_date": "2026-12-14",
+      "plan_year": 2027,
+      "issuer_name": "UnitedHealthcare of Georgia Inc.",
+      "origination_type": "EDE Partner",
+      "origination_platform": "Via Benefits",
+      "enrollment_count": 1,
+      "source_system": "Sisense",
+      "snapshot_id": "ead27edf4460"
+    }
+  ],
+  "issuers": [
+    "Alliant Health Plans, Inc.",
+    "Ambetter from Peach State Health Plan",
+    "Anthem Blue Cross and Blue Shield",
+    "Antidote Health Plan",
+    "BEST Life and Health Insurance Company",
+    "CareSource Georgia Co.",
+    "Cigna Health and Life Insurance Company (CHLIC)",
+    "Delta Dental Insurance Company",
+    "DentaQuest National Insurance Company, Inc.",
+    "Dominion Dental Services, Inc",
+    "Educators Health Plans Life, Accident and Health, Inc.",
+    "Humana Insurance Company",
+    "Kaiser Foundation Health Plan of Georgia, Inc.",
+    "Oscar Health Plan of Georgia",
+    "UnitedHealthcare Insurance Company",
+    "UnitedHealthcare of Georgia Inc."
+  ],
+  "platforms": [
+    "Alliant Health Plans",
+    "Allstate Health Solutions",
+    "Anthem BCBS",
+    "Caresource",
+    "Catch Insurance, LLC",
+    "Centene-Ambetter",
+    "Cigna",
+    "Enterate Insurance",
+    "HealthMarkets",
+    "HealthSherpa",
+    "JET Health Solutions",
+    "Kaiser Permanente",
+    "Lucie, Inc.",
+    "MyMFG",
+    "Oscar Health",
+    "Quotit",
+    "Stride Health",
+    "United HealthCare",
+    "Via Benefits"
+  ],
+  "scope": {
+    "filters": [
+      {
+        "dim": "[enrollment.benefit_effective_date (Calendar)]",
+        "title": "Benefit Effective Date",
+        "identifier_field": false,
+        "members": [
+          "2027-01-01T00:00:00"
+        ],
+        "member_count": 1,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": true
+      },
+      {
+        "dim": "[enrollment_partners.business_name]",
+        "title": "EDE Business Name",
+        "identifier_field": false,
+        "members": null,
+        "member_count": null,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[enrollment.insurance_type_description]",
+        "title": "Insurance Type",
+        "identifier_field": false,
+        "members": [
+          "Dental",
+          "Health"
+        ],
+        "member_count": 2,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[cmr_household.id]",
+        "title": "CMR Household ID",
+        "identifier_field": true,
+        "members": null,
+        "member_count": null,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[ssap_applications.application_status]",
+        "title": "Application Status",
+        "identifier_field": true,
+        "members": null,
+        "member_count": 1,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[ssap_applications.id]",
+        "title": "Application ID",
+        "identifier_field": true,
+        "members": null,
+        "member_count": null,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[enrollment.id]",
+        "title": "Enrollment ID",
+        "identifier_field": true,
+        "members": null,
+        "member_count": null,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[enrollment.enrollment_status_description]",
+        "title": "Enrollment Status",
+        "identifier_field": false,
+        "members": [
+          "Enrolled",
+          "Pending"
+        ],
+        "member_count": 2,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[enrollee.exchg_indiv_identifier]",
+        "title": "Exchange Individual ID",
+        "identifier_field": true,
+        "members": null,
+        "member_count": null,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[enrollee.enrollee_status_description]",
+        "title": "Enrollee Status",
+        "identifier_field": false,
+        "members": [
+          "Enrolled",
+          "Pending"
+        ],
+        "member_count": 2,
+        "turned_off": false,
+        "exclusion": false,
+        "plan_year_filter": false
+      },
+      {
+        "dim": "[partner_permissions.status]",
+        "title": "Parner Permission Status",
+        "identifier_field": false,
+        "members": [
+          "ACTIVE",
+          "INACTIVE"
+        ],
+        "member_count": 2,
+        "turned_off": true,
+        "exclusion": true,
+        "plan_year_filter": false
+      }
+    ],
+    "measure_preserved": true,
+    "completed_only_label": false,
+    "active_only_label": false,
+    "statement": "Counts are the Sisense Breakdown of Enrollments by EDE and Issuer cells for the selected plan year. The approved measure and filters are preserved as observed. Enrollment Status and Enrollee Status are reported from the query that Sisense sent. When those filters include both Enrolled and Pending, the extract covers that combined scope and is not labeled completed-only. Partner Permission Status stays unresolved when its filter uses a nested exclusion or a turnedOff flag, and the extract is not labeled active-only. Business confirmation is required before either label is used. A missing cell is not zero. Totals that add observed cells are not a verified distinct-enrollment total. Plan years are stored and reported separately and are never combined."
+  },
+  "georgia_access_direct": {
+    "origination_platform": "Georgia Access Direct",
+    "status": "NOT_VERIFIED",
+    "enrollment_count": null,
+    "counted_as_zero": false,
+    "calculated_by_subtraction": false,
+    "authoritative_source_identified": false,
+    "candidate_widgets": [],
+    "note": "Georgia Access Direct is NOT VERIFIED. No enrollment count is reported for it. It is not calculated by subtracting EDE partner counts from an overall enrollment total, because equivalent scope and mutually exclusive origination categories have not been validated."
+  },
+  "snapshots": [
+    {
+      "snapshot_id": "ead27edf4460",
+      "plan_year": 2027,
+      "snapshot_timestamp": "2026-12-14T15:41:25Z",
+      "partner_count": 19,
+      "issuer_count": 16,
+      "missing_cells": 63,
+      "zero_cells": 0,
+      "reconciliation_status": "NOT_PERFORMED",
+      "definition_fingerprint": "sha256:fe4b3e399bdbb5f72df1024bdfdc267c6a08cecb7435af1bac3d371bf4383e3e"
+    }
+  ],
+  "comparisons": [
+    {
+      "plan_year": 2027,
+      "compared": true,
+      "prior_snapshot_id": "9eee764aea29",
+      "prior_snapshot_timestamp": "2026-12-14T14:47:26Z",
+      "prior_status": "PENDING_RECONCILIATION",
+      "unchanged": 241,
+      "increased": 0,
+      "decreased": 0,
+      "added": 0,
+      "removed": 0,
+      "missing_not_compared": 63,
+      "lines": [
+        {
+          "issuer_name": "CareSource Georgia Co.",
+          "origination_platform": "Alliant Health Plans",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Alliant Health Plans",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+          "origination_platform": "Alliant Health Plans",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Alliant Health Plans, Inc.",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Antidote Health Plan",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "CareSource Georgia Co.",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Delta Dental Insurance Company",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "DentaQuest National Insurance Company, Inc.",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Dominion Dental Services, Inc",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Humana Insurance Company",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare Insurance Company",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare of Georgia Inc.",
+          "origination_platform": "Allstate Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Antidote Health Plan",
+          "origination_platform": "Caresource",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Caresource",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Catch Insurance, LLC",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Catch Insurance, LLC",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare Insurance Company",
+          "origination_platform": "Catch Insurance, LLC",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Cigna",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Dominion Dental Services, Inc",
+          "origination_platform": "Cigna",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+          "origination_platform": "Cigna",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Alliant Health Plans, Inc.",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Anthem Blue Cross and Blue Shield",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Antidote Health Plan",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "CareSource Georgia Co.",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Delta Dental Insurance Company",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "DentaQuest National Insurance Company, Inc.",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Dominion Dental Services, Inc",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Humana Insurance Company",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Kaiser Foundation Health Plan of Georgia, Inc.",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Oscar Health Plan of Georgia",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare Insurance Company",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare of Georgia Inc.",
+          "origination_platform": "Enterate Insurance",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "HealthMarkets",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "HealthMarkets",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "JET Health Solutions",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Dominion Dental Services, Inc",
+          "origination_platform": "Lucie, Inc.",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+          "origination_platform": "Lucie, Inc.",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "MyMFG",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Oscar Health",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Alliant Health Plans, Inc.",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Ambetter from Peach State Health Plan",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Antidote Health Plan",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Delta Dental Insurance Company",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "DentaQuest National Insurance Company, Inc.",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Dominion Dental Services, Inc",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Educators Health Plans Life, Accident and Health, Inc.",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Humana Insurance Company",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare Insurance Company",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare of Georgia Inc.",
+          "origination_platform": "Quotit",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Stride Health",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Stride Health",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Antidote Health Plan",
+          "origination_platform": "United HealthCare",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "BEST Life and Health Insurance Company",
+          "origination_platform": "Via Benefits",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "Cigna Health and Life Insurance Company (CHLIC)",
+          "origination_platform": "Via Benefits",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        },
+        {
+          "issuer_name": "UnitedHealthcare Insurance Company",
+          "origination_platform": "Via Benefits",
+          "plan_year": 2027,
+          "current": null,
+          "prior": null,
+          "delta": null,
+          "change": "MISSING"
+        }
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "layer": "extraction",
+      "check": "PLAN_YEARS_NOT_COMBINED",
+      "status": "PASS",
+      "detail": "Each snapshot contains one plan year. Report matrices are separate."
+    },
+    {
+      "layer": "extraction",
+      "check": "MISSING_CELLS_NOT_ZERO",
+      "status": "PASS",
+      "detail": "Cells Sisense left empty stay missing. They are not stored or displayed as zero."
+    },
+    {
+      "layer": "extraction",
+      "check": "COMPLETED_ONLY_LABEL",
+      "status": "NOT_APPLIED",
+      "detail": "The extract is not labeled completed-only. Business confirmation is required before that label."
+    },
+    {
+      "layer": "extraction",
+      "check": "ACTIVE_ONLY_LABEL",
+      "status": "NOT_APPLIED",
+      "detail": "The extract is not labeled active-only. Partner Permission Status remains an observed filter, including a nested exclusion or turnedOff flag when present."
+    },
+    {
+      "layer": "extraction",
+      "check": "EDE_DETAILS_NOT_READ",
+      "status": "PASS",
+      "detail": "0 EDE Details response bodies were read."
+    },
+    {
+      "layer": "extraction",
+      "check": "MEASURE_PRESERVED",
+      "status": "PASS",
+      "detail": "The approved measure aggregation was not substituted. Cell sums are not verified distinct totals."
+    },
+    {
+      "layer": "extraction",
+      "check": "GEORGIA_ACCESS_DIRECT",
+      "status": "NOT_VERIFIED",
+      "detail": "Georgia Access Direct is NOT VERIFIED. No enrollment count is reported for it. It is not calculated by subtracting EDE partner counts from an overall enrollment total, because equivalent scope and mutually exclusive origination categories have not been validated."
+    },
+    {
+      "layer": "extraction",
+      "check": "MANUAL_CSV_IS_NOT_THE_SOURCE",
+      "status": "PASS",
+      "detail": "Counts come from the current Sisense query. A CSV, when supplied, is only a reconciliation control."
+    },
+    {
+      "layer": "extraction",
+      "check": "EXTRACTION_GATE_PY2027",
+      "status": "PASS",
+      "detail": "OPERATOR_APPROVAL, APPROVAL_RECORD, QUERY_CONFIRMED_BY_WIDGET_ID, WIDGET_ID, DATASOURCE, ROWS_DIMENSION, COLUMNS_DIMENSION, MEASURE, DEFINITION_FINGERPRINT, BUSINESS_SCOPE_APPROVED, PLAN_YEAR, RESPONSE_COMPLETE, NO_CONSUMER_LEVEL_OUTPUT, EDE_DETAILS_NOT_READ, RESPONSE_SCHEMA_SUPPORTED"
+    },
+    {
+      "layer": "extraction",
+      "check": "RECONCILIATION_PY2027",
+      "status": "NOT_PERFORMED",
+      "detail": "No manual CSV control was provided. Sisense remains the source."
+    }
+  ]
+}
