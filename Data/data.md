@@ -1,26 +1,296 @@
 
 
- python -m ede discover-schema
-2026-12-28 13:03:13,284 [INFO] ede: Run 74639afdfad4: discover-schema
-2026-12-28 13:03:13,832 [INFO] ede.sisense.browser: Launching installed browser channel: msedge (headless=False)
-2026-12-28 13:03:14,142 [INFO] ede.sisense.auth: Saved session found; verifying
-2026-12-28 13:03:18,024 [INFO] ede.sisense.auth: Dashboard navigation landed on: login
-2026-12-28 13:03:18,025 [INFO] ede.sisense.auth: Saved session is expired or invalid; discarding it
-2026-12-28 13:03:21,645 [INFO] ede.sisense.auth: Dashboard navigation landed on: login
-2026-12-28 13:03:21,671 [INFO] ede.sisense.auth: Login form detected; credentials required
-Sisense password (paste or type, then press Enter): 
-2026-12-28 13:03:26,471 [INFO] ede.sisense.auth: Credentials submitted; waiting for the dashboard (complete MFA in the browser if prompted)
-2026-12-28 13:03:29,569 [INFO] ede.sisense.auth: EDE dashboard id 670e6d8923e43f0033fa7ffd is loaded
-2026-12-28 13:03:29,569 [INFO] ede.sisense.auth: Authentication successful
-2026-12-28 13:03:29,582 [INFO] ede.sisense.auth: Session state saved under runtime/auth (never commit or copy this file)
-2026-12-28 13:03:42,956 [INFO] ede.discovery.scroll: Vertical scroll step 1/12: position 700 of 1697; JAQL requests observed so far: 2
-2026-12-28 13:03:46,064 [INFO] ede.discovery.scroll: Vertical scroll step 2/12: position 1400 of 1697; JAQL requests observed so far: 2
-2026-12-28 13:03:49,190 [INFO] ede.discovery.scroll: Vertical scroll step 3/12: position 1696 of 1697; JAQL requests observed so far: 2
-2026-12-28 13:03:54,452 [INFO] ede.discovery.scroll: Scrolling stopped: END_OF_PAGE after 4 step(s) in 14.7 sec
-Datasource schema: METADATA_WITHOUT_COLUMNS
-  The metadata response loaded but lists no columns, so this account does not receive the field list.
-Metadata responses:
-  GET /api/v2/datamodels/MAIN/bytitle: HTTP 200, METADATA_WITHOUT_COLUMNS, 0 columns
-    Structure (names and types only): {"type": "object", "key_count": 3, "unlisted_keys": 0, "keys": {"title": "string", "lastBuildTime": "string", "lastSuccessfulBuildStartTime": "string"}}
-2026-12-28 13:03:54,698 [INFO] ede.discovery.schema_metadata: Datasource schema report: C:\Users\SelmaKazanci\Downloads\project\ede_weekly_reporting_automation\reports\discovery\ede_datasource_schema.json
-(.venv) PS C:\Users\SelmaKazanci\Downloads\project\ede_weekly_reporting_automation> 
+[
+    {
+        "_id": "66f1c311249be2848c2132a2",
+        "buildDestination": {
+            "destination": "elasticube",
+            "database": null
+        },
+        "creator": "665899c542eb5600381a3cb2",
+        "datasets": [
+            "1374ef61-9989-4c14-8ca8-1977d1c6a8ee",
+            "0315f50b-df8f-44e6-9bb1-31561fb3b4f4",
+            "de044a66-19ca-452a-af9f-f708a2a5aaf7",
+            "4c00c397-9180-4d08-b6c6-adf6f73f3e01",
+            "49d55ff5-0790-4350-a78b-f12db5a5eec7",
+            "887d726f-fd33-44dc-9dcb-87e42aabeede",
+            "90b6aebe-999e-483f-b6ad-ccbf66dd2758",
+            "fe90ea8a-cf56-4743-a658-16510a6c6646",
+            "b65a3b22-436b-4d88-aa6a-a9be7e993fbd",
+            "0a8ca80c-f2ed-43c5-8af8-35028fd6ee56",
+            "4f932675-2936-4c75-bb37-758033a46241",
+            "fef41059-41e0-4f1e-9ec1-8982b8dfa9fb",
+            "5bfd9a68-a395-4551-bcd6-7b6f2d690ecf",
+            "aa86a830-d673-420f-a2f8-c7e0c677b714",
+            "bbad1787-4471-4586-b415-ec00d38bf33f",
+            "cbf2b392-3e30-4758-b925-491fd3cfdcf3",
+            "64ba845d-d224-4f05-97ef-8870bfc04f5a",
+            "48408134-d17f-406e-922e-7ca795b09bc5",
+            "c0666480-feef-4168-9c5a-b83bb495dd5f",
+            "3d2f4a66-e66a-4864-b6e4-8b2b8ae7e52c",
+            "9be6d56c-483e-4c9d-a75e-6b8fa0f37166",
+            "ca8400a0-4b37-459a-ba0c-65808316e99b",
+            "b76e0c54-eb0b-4eba-9df8-052038e65281",
+            "f29ac7b5-6476-4cca-9e12-4c63df7cbd1d",
+            "b9e0619c-5173-45f9-a0f3-126e8d08be3c",
+            "f12cb072-63e9-4b09-a0b7-346479522436",
+            "484e9ef5-f3b9-46d8-9e4a-bf574a76140a",
+            "30243c96-b4c4-4cef-b30a-68b47f0a4a56",
+            "bfa9d990-27b0-437f-a6da-7523f813a075",
+            "0e5d3490-1edf-440d-b3e8-a9a549e13fe7",
+            "2ec2118f-ed49-49ea-b252-d69799226a1a",
+            "913821af-4ab2-4db8-a18a-b94b97ae5d13",
+            "e83bc749-f7cb-4503-9972-0d59640c8828",
+            "1d076d96-b845-4c5a-aaec-11caff6a15b7",
+            "0befc945-52ac-4f04-adec-76254ff1453c",
+            "69b2ac85-3561-4d4d-8907-99bf5e42a085",
+            "546b0a65-f199-4fca-94a7-62e49b48deb9",
+            "5e41a601-8de8-4c4c-b157-da956aea3186",
+            "91d5ac8f-18b3-4062-ae6f-adbf4273d0c8",
+            "51939b36-f059-4fc8-a5b6-cd69ee8c90f3",
+            "8b8de266-2920-4ce5-aa81-ed650bc50ffe",
+            "c0e3a418-e8b1-4ece-a0df-1e042df14be0",
+            "4ff137c0-c70f-4ef7-b6bf-9ab817784047",
+            "2a1e0e38-4976-4659-8c46-d3a7c0a418ca",
+            "85c24f30-a475-4c19-8a62-32f78aca91c2",
+            "e6c894c0-54b4-4cbc-85fd-23900ab6b8d7",
+            "cc1cb776-404a-4f85-9dc9-b11a756aacc4",
+            "db688471-95bc-4afc-82ed-478a4315a4f8",
+            "c40340de-39c0-44eb-a22c-acc2b47cb161",
+            "b07fa687-cf13-41ac-89d5-66dbb0b52b88",
+            "3b08fa19-c477-4182-921c-9330a9435c2a",
+            "0daa59e5-c3be-4bdc-9848-014c3656b04a",
+            "93eb6d9c-891d-4fcf-9851-9f55b9729aab",
+            "debab25c-0830-4a1b-b268-dbad4eca71d1",
+            "d1aea153-94fd-4e2c-89c2-8cb0ff5d1112",
+            "b9b83b3b-ba80-4956-849b-fae4627d5ddb",
+            "adc6f8a5-3de5-4483-a77f-5621a3f03395",
+            "29a9df6e-b6ae-4947-88ec-7d627e722855",
+            "f3a19fd2-6fad-4ada-9ba3-31247aa4894e",
+            "39611497-6f00-43cc-ae72-6eedd8c31b26",
+            "279e949d-b876-4f59-9a07-fd418c6f2f18",
+            "2f9b383f-b11f-445e-8033-b7fa31d8de86",
+            "a169d486-e8df-4a1a-b0df-e78b7d8620a6",
+            "578d1064-c941-4db9-b256-d58582e51d71",
+            "16ad2ee2-98d8-49fc-b56a-c35a18d1de92",
+            "8584977e-5a49-4383-b5d1-dc6f3d508852",
+            "e3206d50-84f7-4b81-a082-a85703bdddd5",
+            "9a941df8-932e-4f3a-ba68-8462a0247b57",
+            "508a9159-19e9-4045-8cd4-67d7d6ad8769",
+            "5e6c0baf-4073-491d-bd08-e0f8115d0743",
+            "57bf99af-b9eb-4709-840a-e37a47514597",
+            "88b4fb06-f33f-4cb9-849a-ee2d81fd800a",
+            "594227af-1b82-4098-90e7-598164bb066d",
+            "2866e7d5-59a2-47ce-8769-e6ecfd4dffd3",
+            "421854a1-5383-4a80-a2bb-d0a81053f52f",
+            "27862dfb-f98a-4ae7-b16d-b2359c688838",
+            "b87644d5-4c2e-43d1-8ab0-37014599af1d",
+            "1e5501d1-7f5c-4be0-b0e1-e40c2c12161c",
+            "c8d8bb3d-d22e-4da8-b80d-662fdb83a752",
+            "81145780-cb46-42ab-8e61-11744818ed6e",
+            "15d8e4c1-3f18-4036-b26c-22d7e71fa150",
+            "096f3b38-fec2-4d21-9331-c2424237359f",
+            "3030d0e5-8759-4742-93ad-307264e1ae21",
+            "03af7c69-32d1-4539-8f1a-c256d6be6ea4",
+            "f1fa1628-28a2-449a-9a72-065746280244",
+            "e0311d67-cbfb-472f-bc89-5304f20247d6",
+            "9fb812ec-a03a-451a-9658-2d9c4ec307c2",
+            "3f040a7b-a9f3-474a-8d6a-2d4d3a1b7f18",
+            "418b3c48-deac-49ab-bb60-397dbe3d5c78",
+            "a799cbd1-4653-4e33-8732-3abc5444fa44",
+            "fb4f7157-9441-464c-8986-7cfd41d2a2d5",
+            "ea6d14cc-115d-4419-a7ed-0dfff670f881",
+            "06119301-9d1d-4b27-b06b-6934f4caef2e",
+            "6744c39f-65e9-424b-8b21-36e5f2b4b6fc",
+            "5ef95470-cc28-4db3-b157-b72bd7f5510a",
+            "4a94e5c5-27f3-48b6-996f-c87a742671b0",
+            "03a34d89-b492-4ffa-8bb1-76d8c9470e45",
+            "7b9c149a-7624-49cb-ab74-3de1cf39bb1d",
+            "a3c95f2a-e0c0-471b-b826-43b6e041febd",
+            "ed307af8-b6f9-4549-8be7-86566ac844c7",
+            "2700e00e-b436-4eca-9934-fb5d1879c645",
+            "125de056-78f7-444c-97c1-4507f4b81b02",
+            "71b2e519-6c6e-45f5-bcf6-6245732c14ef",
+            "22737025-fbd7-42ec-a05f-d558922bfd34",
+            "9593d33f-45b9-4167-af52-502c6e4c3fd1",
+            "d7f4577c-a989-40f6-ad70-507759559106",
+            "ee03f372-b298-4239-9b61-974438ec2f20",
+            "04357e78-d396-4588-a1af-61e0309eed8d",
+            "c5b0dc68-8286-4f97-aa83-113f624b9d29",
+            "5396d0b0-647a-441e-8ea4-b5ff4a4ec5b9",
+            "e7e6df4b-d917-4c34-9da4-186c9f0d2dd6",
+            "8a9f6e6a-5633-46cc-8c05-b47db3560598",
+            "196f5c76-9784-467b-9787-a724ddd5d45f",
+            "be37b728-de7e-4dec-b934-599fe57870be",
+            "12c831a9-c6b8-4caa-965d-816fd49f9fa7",
+            "faee8593-eb84-434e-a13a-b282914c86b4",
+            "71f29aa6-bd44-4bd4-a0fe-0053b7c8d656",
+            "cf77f401-4e7e-48f0-a90a-1e4d70e3af7e",
+            "7c7cc836-f4cc-436c-8bef-b277ca3e42aa",
+            "f68c285d-0fe9-420d-a4a8-ef7416eafe76",
+            "580d3c2d-6f51-4c71-a88d-6b5f2b9a626f",
+            "cade2c72-dfbb-4e33-bf9d-56cf4ee5f6b6",
+            "c4f6e850-9970-4027-8134-af73a3fe7414",
+            "0bf8c397-1e00-45a6-b4d5-da67ea8e7205",
+            "ef365548-1771-4886-ae7d-55e6fc9a05a4",
+            "9a594fd5-ac6d-4241-95a7-7232fa5f3091",
+            "fb4d9dd1-e899-4ee3-a70f-53aaa4effc4a",
+            "157af43a-2837-4f8e-9517-557a9334dda5",
+            "50ba58c7-2eda-4574-8d7f-06a68e29e572",
+            "e8e7327c-2ece-4e04-bd3b-6d381bde2928",
+            "da8b972f-956d-47df-bfa3-ea5baef14d41",
+            "463c7104-b7cd-4caa-bc19-304a3978f684",
+            "610238e6-d3c2-4e99-978d-ecb15c6a8782",
+            "e42f65e0-a7c7-485a-925e-047ff17304c8",
+            "f9712d0f-d3cb-4721-9730-41e72522825c",
+            "3e734a6b-97c4-46c1-ac29-f58d01ccc2d4",
+            "da0e214a-0861-4581-bff9-bbfeb58737fc",
+            "18cf48cc-f9da-4187-a7e3-15989fc06480",
+            "39eb01ae-c48e-4763-ba29-2626a2727019",
+            "da06d3b6-6f06-470d-87fc-159b8880563c",
+            "466ab0ca-46a5-4dc6-994f-fa8242d09dbc",
+            "1c273327-5797-4f03-89c4-a6cf02c48cbc",
+            "bf7dddc3-c1a9-4376-aae0-b7c617e2ee55",
+            "218f0d42-7d8a-496f-845d-31d2bf6f3461",
+            "99ed2dcc-23be-4873-95f9-369d39ccab04",
+            "c4801ce4-5aeb-46e0-b7a0-ca2c89832368",
+            "0eb51bfa-30fd-4ccd-8570-b432de2f6d59",
+            "f4a6765b-f0e2-4b5c-baa6-eb8e51ec4744",
+            "3a7088a3-9a81-4d20-9253-f8320b1ad96c",
+            "e3cbe17b-8a4c-47d6-9184-c86884b0984a",
+            "8bc2563b-ec2a-4b43-bf32-cf9c34c24009",
+            "7daae0c3-10ec-476d-b9f0-6c5f0dc67571",
+            "39d1c2f0-83f8-440e-9dff-bb0c3d869ea1",
+            "9397fc18-e4b8-4afc-a3bc-03d13d3159ed",
+            "e8eb59f1-17d9-42ec-8b33-95379981e11d",
+            "3d498b37-b61b-4bdf-881e-5b9d0b0f3a10",
+            "75cc07df-ecd7-45fc-98da-d2969f554d14",
+            "25d040d3-3873-46a1-8572-01a65dabb97d",
+            "8fc16905-3f52-412d-96e2-29b060962b61",
+            "1082bb57-a6fe-42e9-8981-2a6d49901ce9",
+            "9f541f63-622a-4855-81d5-563483afcf04",
+            "139f0aeb-d615-4624-92fa-91ea370a2c66",
+            "4a4adaf2-b20c-4d71-94a2-5e4f27d14300",
+            "e17f4fc4-2ce1-4246-85ed-c3feaf426adb",
+            "d71f87b9-a625-4b2a-a338-058129b815df",
+            "291ed1ea-c805-4403-bd46-95cef8a44d07",
+            "027876a8-d2c1-4485-8065-491bd173f223",
+            "64c75fe9-5d86-4189-999f-4491e3650fd4",
+            "3201bac6-cfdc-4e52-a36b-9c8975d38cc1",
+            "581fd784-84b1-450b-98c0-9c452fea62cd",
+            "59464f66-3eb5-437b-a42f-b8d3db74861a",
+            "d0125937-5511-43a1-b746-4557409c38f7",
+            "3f285190-6476-46a0-b82e-9ed5db86fcad",
+            "de3c1599-9815-49dc-b0ed-05913fb68a5b",
+            "0e21f33b-3df5-4b00-96b0-cfb77a5ecbc1",
+            "36d91c96-3ce1-44d5-b413-7f5e408d4fd3",
+            "936c5d68-be48-4325-9014-34d6d1b89a58",
+            "2b6a9b07-e374-48af-95fa-8accb47550b2",
+            "c4d092f2-e31d-4613-84d2-f50d8726277f",
+            "6ce6250a-3851-454c-a58a-918fece694bc",
+            "3ba8c91e-12a7-478f-aefb-1fea25083619",
+            "d8d1be7a-23e7-4c78-abc5-6ee279387d84",
+            "168e1ddc-7537-4d40-91b7-e32bcfb0df00",
+            "e469507f-2b85-4e68-adba-befe6a38fe41",
+            "2beff296-795b-402e-bcf3-4cc6d89e7647",
+            "24efdf04-5d70-4d96-aeec-8ea8ba7ef1f3",
+            "123f26cf-fe0e-4e95-87bb-b7cfe9485bfc",
+            "1d7eba7c-74d7-4ded-b2a4-d4f6c5d3fd1d",
+            "aea6e2fd-3abd-41bd-bbc3-54d1592ed81b",
+            "31e949f1-9871-4295-b16a-d0572b805968",
+            "6c660d5d-88e1-4235-9739-da48f09bdd3e",
+            "9580988d-3f99-4829-bbd6-3e5972ac35eb"
+        ],
+        "experiments": {},
+        "fiscal": "system",
+        "hasDatasetsWithoutConnectionParameters": false,
+        "lastUpdated": "2026-12-16T20:04:52.585Z",
+        "modelStatistics": {
+            "enableModelStatistics": true,
+            "allTablesPerCollection": true,
+            "maxTablesPerCollection": 2,
+            "recollectStatsInterval": 12
+        },
+        "modeling-transformations": [],
+        "oid": "d02f3853-7052-4024-b6a2-2f63adea0257",
+        "relationType": "regular",
+        "server": "LocalHost",
+        "shares": [
+            {
+                "partyId": "66f18cdc56fa19002e927bb0",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "66f18ce556fa19002e927bb1",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "66fd9476f642a8002e0b026b",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "66b24ad90f4b1c00392f0639",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "66b64f8b0f4b1c00392f0642",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "671fc2b7f642a8002e0b02d9",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "67225f56f642a8002e0b02e3",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "66e4766a56fa19002e927ba3",
+                "type": "group",
+                "permission": "r"
+            },
+            {
+                "partyId": "665899c542eb5600381a3cb2",
+                "type": "user",
+                "permission": "w"
+            },
+            {
+                "partyId": "665f4f946afa7500388dc4c8",
+                "type": "user",
+                "permission": "r"
+            },
+            {
+                "partyId": "66c365420f4b1c00392f064a",
+                "type": "user",
+                "permission": "w"
+            },
+            {
+                "partyId": "6acd2062ed3c833af49c5192",
+                "type": "group",
+                "permission": "r"
+            }
+        ],
+        "tenantId": "66471f0405517c001ffc0377",
+        "title": "MAIN",
+        "type": "extract",
+        "importTime": null,
+        "lastBuildAttempt": null,
+        "lastBuildTime": "2026-12-28T12:49:59.847Z",
+        "lastSuccessfulBuildStartTime": "2026-12-28T10:00:25.379Z",
+        "lastSuccessfulManualBuildStartTime": "2026-12-28T10:00:25.379Z",
+        "schemaId": null,
+        "shouldUpdateScheduleOnManualBuild": null,
+        "lastSuccessfulBuildTime": "2026-12-28T12:49:59.847Z",
+        "strikeBuildFailures": 0,
+        "lastBuildTimeFromNextECM": "2026-12-28T12:49:59.847Z",
+        "analyticalEngine": {}
+    }
+]
